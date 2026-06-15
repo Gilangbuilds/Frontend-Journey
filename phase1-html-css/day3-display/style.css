@@ -1,0 +1,36 @@
+ .box {
+    width: 120px;
+    height: 120px;
+    margin: 10px;
+    text-align: center;
+    line-height: 120px;
+    font-family: arial, sans-serif;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.red {
+    background-color: red;
+    color: white;
+}
+
+.green {
+    background-color: green;
+    color: white;
+}
+
+.blue {
+    background-color: blue;
+    color: white;
+}
+
+button {
+    margin-top: 20px;
+    padding: 8px 16px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
